@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Rota PVH | Guia Turístico de Porto Velho
+    </title>
+    
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+    <a href="#" class="logo">
+        Rota PVH
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Abrir menu"
+    >
+        ☰
+    </button>
+
+    <ul id="menu">
+
+        <li>
+            <a href="#inicio">Início</a>
+        </li>
+
+        <li>
+            <a href="#historico">Pontos Históricos</a>
+        </li>
+
+        <li>
+            <a href="#roteiros">Roteiros</a>
+        </li>
+
+        <li>
+            <a href="#tour">Agende seu Tour</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+    </header>
+
+
+    <main>
+
+        <section id="inicio">
+
+            <h1>
+                Descubra Porto Velho
+            </h1>
+
+            <p>
+                Conheça a história, a cultura e as belezas
+                de Porto Velho, Rondônia.
+            </p>
+
+            <a href="#historico">
+                Conheça os pontos turísticos
+            </a>
+
+        </section>
+
+
+        <section id="historico">
+
+    <h2>Pontos Históricos de Porto Velho</h2>
+
+    <p class="descricao-secao">
+        Conheça lugares que fazem parte da história
+        e da identidade cultural de Porto Velho.
+    </p>
+
+    <div class="pontos">
+
+        <!-- CARD 1 -->
+
+        <article class="card-ponto">
+
+    <img 
+        src="img/madeira-mamore.jpg" 
+        alt="Estrada de Ferro Madeira-Mamoré"
+    >
+
+    <div class="card-conteudo">
+
+        <span class="numero">
+            01
+        </span>
+
+        <span class="categoria">
+            Patrimônio Histórico
+        </span>
+
+        <h3>
+            Estrada de Ferro Madeira-Mamoré
+        </h3>
+
+        <p>
+            Um dos principais símbolos da história de Porto Velho.
+            A ferrovia está diretamente ligada ao processo de formação
+            e desenvolvimento da cidade e representa um importante
+            patrimônio histórico de Rondônia.
+        </p>
+
+        <button onclick="mostrarInfo('madeira-mamore')">
+            Saiba mais →
+        </button>
+
+    </div>
+
+</article>
+
+
+        <!-- CARD 2 -->
+
+        <article class="card-ponto">
+
+    <img 
+        src="img/tres-caixas.jpg" 
+        alt="Três Caixas d'Água de Porto Velho"
+    >
+
+    <div class="card-conteudo">
+
+        <span class="numero">
+            02
+        </span>
+
+        <span class="categoria">
+            Símbolo Histórico
+        </span>
+
+        <h3>
+            Três Caixas d'Água
+        </h3>
+
+        <p>
+            As Três Caixas d'Água são um dos símbolos mais conhecidos
+            de Porto Velho e fazem parte da memória e da identidade
+            histórica da cidade.
+        </p>
+
+        <button onclick="mostrarInfo('caixas-agua')">
+            Saiba mais →
+        </button>
+
+    </div>
+
+</article>
+
+
+        <!-- CARD 3 -->
+
+        <article class="card-ponto">
+
+    <img 
+        src="img/mercado-cultural.jpg" 
+        alt="Mercado Cultural de Porto Velho"
+    >
+
+    <div class="card-conteudo">
+
+        <span class="numero">
+            03
+        </span>
+
+        <span class="categoria">
+            Cultura e História
+        </span>
+
+        <h3>
+            Mercado Cultural
+        </h3>
+
+        <p>
+            Espaço tradicional de Porto Velho relacionado à cultura
+            e às manifestações artísticas de Porto Velho, reunindo
+            história, gastronomia e eventos culturais.
+        </p>
+
+        <button onclick="mostrarInfo('mercado-cultural')">
+            Saiba mais →
+        </button>
+
+    </div>
+
+</article>
+
+    </div>
+
+</section>
+
+
+        <section id="roteiros">
+
+            <h2>
+                Escolha seu Roteiro
+            </h2>
+
+            <div class="roteiros">
+
+                <article>
+
+                    <h3>
+                        Roteiro Histórico
+                    </h3>
+
+                    <p>
+                        Conheça os principais lugares relacionados
+                        à história de Porto Velho.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <h3>
+                        Roteiro Cultural
+                    </h3>
+
+                    <p>
+                        Explore a cultura, a gastronomia e as
+                        manifestações culturais da cidade.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <h3>
+                        Roteiro Natureza
+                    </h3>
+
+                    <p>
+                        Descubra áreas verdes e atrações naturais
+                        da região.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section id="tour">
+
+    <h2>Agende seu Tour</h2>
+
+    <p class="descricao-secao">
+        Escolha seu roteiro e preencha seus dados para
+        solicitar uma experiência turística em Porto Velho.
+    </p>
+
+    <form id="form-tour">
+
+        <div class="campo">
+
+            <label for="nome">
+                Nome completo
+            </label>
+
+            <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Digite seu nome completo"
+                required
+            >
+
+        </div>
+
+
+        <div class="campo">
+
+            <label for="email">
+                E-mail
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="seuemail@email.com"
+                required
+            >
+
+        </div>
+
+
+        <div class="campo">
+
+            <label for="telefone">
+                Telefone
+            </label>
+
+            <input
+                type="tel"
+                id="telefone"
+                name="telefone"
+                placeholder="(69) 99999-9999"
+                required
+            >
+
+        </div>
+
+
+        <div class="campo">
+
+            <label for="data">
+                Data desejada para o tour
+            </label>
+
+            <input
+                type="date"
+                id="data"
+                name="data"
+                required
+            >
+
+        </div>
+
+
+        <div class="campo">
+
+            <label for="pessoas">
+                Quantidade de pessoas
+            </label>
+
+            <input
+                type="number"
+                id="pessoas"
+                name="pessoas"
+                min="1"
+                max="20"
+                placeholder="Ex: 2"
+                required
+            >
+
+        </div>
+
+
+        <div class="campo">
+
+            <label for="roteiro">
+                Escolha o roteiro
+            </label>
+
+            <select
+                id="roteiro"
+                name="roteiro"
+                required
+            >
+
+                <option value="">
+                    Selecione um roteiro
+                </option>
+
+                <option value="historico">
+                    Roteiro Histórico
+                </option>
+
+                <option value="cultural">
+                    Roteiro Cultural
+                </option>
+
+                <option value="natureza">
+                    Roteiro Natureza
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="campo campo-completo">
+
+            <label for="observacoes">
+                Observações
+            </label>
+
+            <textarea
+                id="observacoes"
+                name="observacoes"
+                rows="5"
+                placeholder="Conte-nos se possui alguma preferência ou observação..."
+            ></textarea>
+
+        </div>
+
+
+        <button
+            type="submit"
+            class="botao-enviar"
+        >
+            Solicitar Tour
+        </button>
+
+    </form>
+
+    <div
+        id="mensagem-sucesso"
+        class="mensagem-sucesso"
+    ></div>
+
+</section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            &copy; 2026 Rota PVH — Guia Turístico de Porto Velho
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,439 @@
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f7f6;
+    color: #263238;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+header {
+    background-color: #064e3b;
+    color: white;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #fbbf24;
+}
+
+
+/* ========================================
+   CONTEÚDO PRINCIPAL
+======================================== */
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+
+/* ========================================
+   SEÇÃO INICIAL
+======================================== */
+
+#inicio {
+    background-color: #0f766e;
+    color: white;
+    padding: 80px 40px;
+    text-align: center;
+    border-radius: 15px;
+    margin-bottom: 50px;
+}
+
+#inicio h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+#inicio p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+#inicio a {
+    display: inline-block;
+    background-color: #fbbf24;
+    color: #263238;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#inicio a:hover {
+    background-color: #f59e0b;
+}
+
+
+/* ========================================
+   PONTOS HISTÓRICOS
+======================================== */
+
+#historico {
+    margin-top: 50px;
+}
+
+#historico h2 {
+    font-size: 32px;
+    color: #064e3b;
+    margin-bottom: 10px;
+}
+
+.descricao-secao {
+    margin-bottom: 30px;
+}
+
+
+/* ========================================
+   CARDS DOS PONTOS TURÍSTICOS
+======================================== */
+
+.pontos {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    align-items: stretch;
+    margin-top: 30px;
+}
+
+.card-ponto {
+    flex: 1 1 300px;
+    max-width: 380px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.card-ponto:hover {
+    transform: translateY(-8px);
+}
+
+
+/* IMAGEM DO CARD */
+
+.card-ponto img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* CONTEÚDO DO CARD */
+
+.card-conteudo {
+    padding: 25px;
+    flex: 1;
+}
+
+.numero {
+    color: #f59e0b;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.categoria {
+    display: block;
+    color: #f59e0b;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 8px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.card-conteudo h3 {
+    margin: 10px 0;
+    color: #064e3b;
+    font-size: 22px;
+}
+
+.card-conteudo p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+
+/* BOTÃO SAIBA MAIS */
+
+.card-conteudo button {
+    border: none;
+    background: none;
+    color: #0f766e;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0;
+}
+
+.card-conteudo button:hover {
+    color: #f59e0b;
+}
+
+
+/* ========================================
+   ROTEIROS
+======================================== */
+
+#roteiros {
+    margin-top: 60px;
+}
+
+#roteiros h2 {
+    margin-bottom: 20px;
+}
+
+.roteiros {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.roteiros article {
+    flex: 1;
+    min-width: 250px;
+    background-color: #d1fae5;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+
+/* ========================================
+   FORMULÁRIO DO TOUR
+======================================== */
+
+#tour {
+    margin-top: 70px;
+}
+
+#tour h2 {
+    color: #064e3b;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+#tour > p {
+    margin-bottom: 30px;
+}
+
+#form-tour {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.campo {
+    flex: 1 1 350px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-completo {
+    flex-basis: 100%;
+}
+
+.campo label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #064e3b;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: #0f766e;
+}
+
+
+/* BOTÃO DO FORMULÁRIO */
+
+.botao-enviar {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0f766e;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-enviar:hover {
+    background-color: #064e3b;
+}
+
+
+/* MENSAGEM DE SUCESSO */
+
+.mensagem-sucesso {
+    max-width: 800px;
+    margin: 20px auto 0;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+footer {
+    background-color: #064e3b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+/* ========================================
+   MENU HAMBÚRGUER
+======================================== */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 768px) {
+
+    nav {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: #064e3b;
+
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+        padding: 20px 0;
+
+        z-index: 1000;
+    }
+
+    nav ul.menu-aberto {
+        display: flex;
+    }
+
+    #inicio h1 {
+        font-size: 36px;
+    }
+
+    #inicio {
+        padding: 50px 20px;
+    }
+
+    .pontos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-ponto {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .card-ponto img {
+        height: 220px;
+    }
+
+    .roteiros {
+        flex-direction: column;
+    }
+
+    #form-tour {
+        padding: 20px;
+    }
+
+    .campo {
+        flex-basis: 100%;
+    }
+
+}
